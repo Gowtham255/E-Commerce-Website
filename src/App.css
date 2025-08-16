@@ -1,0 +1,445 @@
+
+/* NAVBAR STYLES */
+.navbar-brand {
+  font-size: 1.5rem; /* 24px */
+  font-weight: 700;
+  color: #333;
+  text-decoration: none;
+}
+
+.navbar-nav {
+  gap: 1.7rem;
+  background-color:rgb(255, 210, 9);
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.navbar-nav a {
+  font-size: 1.125rem; /* 18px */
+  font-weight: 500;
+  color: #333;
+  text-decoration: none;
+  transition: color 0.3s ease;
+  padding: 0.5rem 0.5;
+  position: relative;
+}
+.navbar-nav a.active {
+  color: #f8f4f4;
+  font-weight: 500;
+}
+
+.navbar-nav a.active:hover {
+ color: #fcfcfd;
+}
+.navbar-nav a:hover {
+  color: #fcfcfd;
+}
+
+.navbar-nav a::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: #f8f4f4;
+  transition: width 0.3s ease;
+}
+
+.navbar-nav a:hover::after {
+  width: 100%;
+}
+
+/* CAROUSEL STYLES */
+.carousel-item img {
+  height: 550px;
+  width: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 400px;
+  }
+}
+
+/* CART PRODUCT STYLES */
+.cartProductContainer {
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin: 0.75rem;
+  padding: 1.25rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
+}
+
+.cartProductContainer:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.cartProductContainer img {
+  height: 200px;
+  width: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+
+/* TOTAL PRICE STYLES */
+.total {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #2c3e50;
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+@media (max-width: 576px) {
+  .total {
+    font-size: 2rem;
+  }
+}
+@media (max-width: 992px) {
+  .navbar-nav {
+    gap: 1.2rem;
+  }
+  
+  .carousel-item img {
+    height: 450px;
+  }
+  
+  .cartProductContainer img {
+    height: 180px;
+    width: 180px;
+  }
+}
+
+/* Medium devices (tablets, 768px and up) */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.3rem;
+  }
+  
+  .navbar-nav {
+    gap: 0.8rem;
+    padding: 1rem 0;
+  }
+  
+  .navbar-nav a {
+    font-size: 1rem;
+    padding: 0.3rem 0;
+  }
+  
+  .carousel-item img {
+    height: 350px;
+  }
+  
+  .cartProductContainer {
+    margin: 0.5rem;
+    padding: 1rem;
+  }
+  
+  .cartProductContainer img {
+    height: 150px;
+    width: 150px;
+  }
+  
+  .total {
+    font-size: 2rem;
+  }
+  
+  .statusContainer {
+    height: 250px;
+    padding: 1rem;
+  }
+  
+  .register-form,
+  .login-form {
+    padding: 15px;
+  }
+  
+  .register-form .submit-btn {
+    font-size: 18px;
+  }
+}
+
+/* Small devices (landscape phones, 576px and up) */
+@media (max-width: 576px) {
+  .navbar-brand {
+    font-size: 1.1rem;
+  }
+  
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .carousel-item img {
+    height: 250px;
+  }
+  
+  .cartProductContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .cartProductContainer img {
+    height: 120px;
+    width: 120px;
+    margin-bottom: 1rem;
+  }
+  
+  .total {
+    font-size: 1.8rem;
+  }
+  
+  .statusContainer {
+    height: auto;
+    position: static;
+    margin-bottom: 1rem;
+  }
+  
+  .register-form,
+  .login-form {
+    max-width: 100%;
+    padding: 10px;
+  }
+  
+  .register-form .submit-btn {
+    font-size: 16px;
+    padding: 8px;
+  }
+  
+  .form-footer {
+    font-size: 12px;
+  }
+}
+
+/* Extra small devices (portrait phones, less than 576px) */
+@media (max-width: 400px) {
+  .navbar-brand {
+    font-size: 1rem;
+  }
+  
+  .carousel-item img {
+    height: 200px;
+  }
+  
+  .cartProductContainer img {
+    height: 100px;
+    width: 100px;
+  }
+  
+  .total {
+    font-size: 1.5rem;
+  }
+  
+  .statusContainer h2 {
+    font-size: 1.2rem;
+  }
+  
+  .submit-btn {
+    padding: 8px;
+    font-size: 14px;
+  }
+}
+
+/* homepage media queries */
+
+/* App.css */
+
+/* Base styles for all components */
+.main-content {
+  padding-top: 20px; /* Default padding for desktop */
+}
+
+/* Mobile-specific spacing */
+@media (max-width: 768px) {
+  .main-content {
+    padding-top: 60px; /* Increased spacing for mobile */
+  }
+  
+  /* Additional spacing for specific components if needed */
+  .home-page,
+  .products-page {
+    margin-top: 0px;
+  }
+}
+
+/* STATUS CONTAINER STYLES */
+.statusContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  position: sticky;
+  top: 1rem;
+  height: 300px;
+  background-color: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.statusContainer h2 {
+  color: #343a40;
+  margin-bottom: 1rem;
+}
+
+.statusContainer p {
+  color: #6c757d;
+  margin-bottom: 0.5rem;
+}
+
+/* register form */
+.register-form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.register-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-group input.error {
+  border-color: #ff0000;
+}
+
+.error-message {
+  color: #ff0000;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #fceb06;
+  color: rgb(14, 13, 13);
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: 500;
+  transition: background-color 0.3s ease;
+}
+
+.submit-btn:hover {
+  background-color: #080808;
+  color: #fff;
+}
+
+/* login form */
+.login-form {
+  max-width: 400px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.login-form h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+.form-group input.error {
+  border-color: #ff0000;
+}
+
+.error-message {
+  color: #ff0000;
+  font-size: 12px;
+  margin-top: 5px;
+  display: block;
+}
+
+.submit-btn {
+  width: 100%;
+  padding: 10px;
+  background-color: #4285f4;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+.submit-btn:hover:not(:disabled) {
+  background-color: #3367d6;
+}
+
+.submit-btn:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.form-footer {
+  margin-top: 20px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.form-footer a {
+  color: #4285f4;
+  text-decoration: none;
+}
+
+.form-footer a:hover {
+  text-decoration: underline;
+}
+
+.form-footer p {
+  margin: 8px 0;
+}
